@@ -1,0 +1,78 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 2rem;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+h1, h2, h3 {
+  color: #2c3e50;
+}
+
+label {
+  display: block;
+  margin-top: 1rem;
+}
+
+input[type="text"],
+input[type="password"] {
+  padding: 0.5rem;
+  margin-top: 0.3rem;
+  width: 300px;
+  max-width: 100%;
+  box-sizing: border-box;
+}
+
+button {
+  margin-top: 1rem;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+}
+
+.error-message {
+  color: red;
+  font-size: 0.9rem;
+}
+
+.success-message {
+  color: green;
+  font-weight: bold;
+  margin-top: 1rem;
+}
+
+/* Dark mode styles */
+.dark-mode {
+  background-color: #222;
+  color: #eee;
+}
+
+.dark-mode input,
+.dark-mode button {
+  background-color: #444;
+  color: #eee;
+  border: none;
+}
+
+.dark-mode button:hover {
+  background-color: #666;
+}
+
+/* To-do list styles */
+#todo-list {
+  margin-top: 1rem;
+  list-style-type: none;
+  padding-left: 0;
+}
+
+#todo-list li {
+  background: #e1e1e1;
+  padding: 0.5rem;
+  margin-bottom: 0.5rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.dark-mode #todo-list li {
+  background: #555;
+}
